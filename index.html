@@ -228,7 +228,9 @@
                         <th>Merk / Tipe</th>
                         <th>Kategori</th>
                         <th class="text-center">Jml</th>
-                        <th>Kondisi / Status</th>
+                        <th>Kondisi / Status</th> 
+                        <th>Tahun Produksi</th>
+                        <th>Tanggal Pembelian</th>
                         <th>Lokasi</th>
                     </tr>
                 </thead>
@@ -307,6 +309,8 @@
                         <td><span class="badge ${badgeClass}">${item["Kategori"] || '-'}</span></td>
                         <td class="text-center font-bold" style="color: #111827;">${item["Stok / Jml"] || '0'}</td>
                         <td style="color: #4b5563;">${item["Kondisi / Satuan"] || '-'}</td>
+                        <td style="color: #4b5563;">${item["Tahun Produksi"] || '-'}</td>
+                        <td style="color: #4b5563;">${item["Tanggal Pembelian"] || '-'}</td>
                         <td style="color: #6b7280;">${item["Lokasi Penyimpanan"] || '-'}</td>
                     </tr>
                 `;
